@@ -1,6 +1,6 @@
 # OGDDG Loader
 
-Latest build: **v1.0.11**
+Latest build: **v1.0.12**
 
 ## Install
 1. Download `OGDDG_Loader.exe` from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
@@ -9,3 +9,5 @@ Latest build: **v1.0.11**
 4. Select a profile (Voxel Wars, Phantom Forces, or Other beta) and click **Attach**.
 
 `OGDDG.cer` is the public certificate, included in the release zip for manual install if needed.
+
+The **Admin** page is owner-only: it unlocks with a Supabase service key.
