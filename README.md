@@ -1,6 +1,6 @@
 # OGDDG Loader
 
-Latest build: **v1.0.13**
+Latest build: **v1.0.14**
 
 ## Install
 1. Download `OGDDG_Loader.exe` from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
@@ -10,4 +10,4 @@ Latest build: **v1.0.13**
 
 `OGDDG.cer` is the public certificate, included in the release zip for manual install if needed.
 
-The **Admin** page is owner-only: it unlocks with a Supabase service key.
+The owner menu is hidden: click the version badge five times, then unlock with the admin key.
