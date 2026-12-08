@@ -1,6 +1,6 @@
 # OGDDG
 
-Latest: **v1.0.41**
+Latest: **v1.0.43**
 
 ## Install
 1. Download **OGDDG.exe** from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
