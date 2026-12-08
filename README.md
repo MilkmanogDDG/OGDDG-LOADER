@@ -1,13 +1,17 @@
-# OGDDG Loader
+# OGDDG
 
-Latest build: **v1.0.21**
+Latest: **v1.0.35**
 
 ## Install
-1. Download `OGDDG_Loader.exe` from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
-2. Run it, paste your license key, and click **Activate**.
-3. If prompted, click **Trust certificate** so Windows trusts the build.
-4. Select Voxel Wars or Sniper Arena, then click **Attach**.
+1. Download **OGDDG.exe** from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
+2. Run it and accept the UAC prompt.
+3. Paste your key and click Check.
+4. Click Trust certificate if prompted.
 
-`OGDDG.cer` is the public certificate, included in the release zip for manual install if needed.
+## Supported games
+- Voxel Wars
+- Sniper Arena
 
-The owner menu is hidden: click the version badge five times, then unlock with the admin key.
+Both use ESP + aim. The loader detects the current game, selects it, and injects automatically. Click the version badge 5 times for the hidden owner menu.
+
+Updates install automatically on launch.
