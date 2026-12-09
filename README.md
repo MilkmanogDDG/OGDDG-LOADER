@@ -1,6 +1,6 @@
 # OGDDG
 
-Latest: **v1.0.56**
+Latest: **v1.0.60**
 
 ## Install
 1. Download **OGDDG.exe** from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
@@ -25,15 +25,21 @@ These appear in the loader marked Under construction and do not auto-attach yet.
 - Auto update on launch and every 5 minutes
 - Owner menu: hidden admin, key generation, lifetime/timed keys, revoke, CSV export, error logs
 - Encrypted payload, obfuscated loader, packed cheat
+- Single-instance guard, repair install, rollback, launcher settings
+- Diagnostics upload and owner Diag/Server views
+- Changelog viewer, beta channel, download speed
 
 ## Changelog
-### v1.0.56
+### v1.0.60
+- Loader QoL/security batch (guard, repair, diag, stats, tray settings, progress)
+
+### v1.0.60
 - Marked AFK games Under construction
 - Universe-ID detection for match subplaces
 - Aimbot defaults to Always
-### v1.0.55
+### v1.0.60
 - Game detection by universe ID
-### v1.0.54
+### v1.0.60
 - Aimbot activation fix
-### v1.0.53
+### v1.0.60
 - Remote/script string dumper
