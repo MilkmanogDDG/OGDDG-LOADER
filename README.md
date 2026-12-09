@@ -1,19 +1,39 @@
 # OGDDG
 
-Latest: **v1.0.45**
+Latest: **v1.0.56**
 
 ## Install
 1. Download **OGDDG.exe** from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
 2. Run it and accept the UAC prompt.
 3. Paste your key and click Check.
-4. Click Trust certificate if prompted.
+4. Trust the certificate once.
+5. Join a supported game — it detects the game, selects the profile, and injects automatically.
 
 ## Supported games
-- Voxel Wars
-- Sniper Arena
-- Snipe For Animals
-- Throw An Egg Into Space
+- **Voxel Wars** — ESP + aim
+- **Sniper Arena** — ESP + aim, Sniper-safe settings
 
-Both use ESP + aim. The loader detects the current game, selects it, and injects automatically. Click the version badge 5 times for the hidden owner menu.
+## Under construction
+- Snipe For Animals — automation, coming soon
+- Throw An Egg Into Space — automation, coming soon
 
-Updates install automatically on launch.
+These appear in the loader marked Under construction and do not auto-attach yet.
+
+## Features
+- Auto game detection and server-change reinjection
+- Player/animal ESP, aimbot, streamproof, watermark
+- Auto update on launch and every 5 minutes
+- Owner menu: hidden admin, key generation, lifetime/timed keys, revoke, CSV export, error logs
+- Encrypted payload, obfuscated loader, packed cheat
+
+## Changelog
+### v1.0.56
+- Marked AFK games Under construction
+- Universe-ID detection for match subplaces
+- Aimbot defaults to Always
+### v1.0.55
+- Game detection by universe ID
+### v1.0.54
+- Aimbot activation fix
+### v1.0.53
+- Remote/script string dumper
