@@ -1,6 +1,6 @@
 # OGDDG
 
-Latest: **v1.0.60**
+Latest: **v1.0.67**
 
 ## Install
 1. Download **OGDDG.exe** from [Releases](https://github.com/MilkmanogDDG/OGDDG-LOADER/releases/latest).
@@ -30,16 +30,22 @@ These appear in the loader marked Under construction and do not auto-attach yet.
 - Changelog viewer, beta channel, download speed
 
 ## Changelog
-### v1.0.60
+### v1.0.67
+- Aimbot default key is right mouse (Hold)
+- ESC closes menu and passes through
+- Hidden cheat console; loader stays in tray through lobby switches
+- Fixed single-instance UAC race and focus
+
+### v1.0.67
 - Loader QoL/security batch (guard, repair, diag, stats, tray settings, progress)
 
-### v1.0.60
+### v1.0.67
 - Marked AFK games Under construction
 - Universe-ID detection for match subplaces
 - Aimbot defaults to Always
-### v1.0.60
+### v1.0.67
 - Game detection by universe ID
-### v1.0.60
+### v1.0.67
 - Aimbot activation fix
-### v1.0.60
+### v1.0.67
 - Remote/script string dumper
